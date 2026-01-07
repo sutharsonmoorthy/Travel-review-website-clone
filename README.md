@@ -44,4 +44,8 @@ open index.html
 
 or
 
-by visiting this link: 
+by visiting this link: https://sutharsonmoorthy.github.io/Travel-review-website-clone/
+
+Thank you for taking the time to review this project.
+Feedback and suggestions are always welcome.
+
